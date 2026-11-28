@@ -1,8 +1,8 @@
 {
-  "version": "0.12.0",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.12.0/Fascikel-0.12.0-x64-setup.exe",
-  "sha256": "7aa5829926ecc9f0f469d581953e71d4c10785b9524c344776d8b25cbfeaf771",
-  "size": 9586192,
-  "publishedAt": "2026-11-28T20:01:04.215Z",
-  "notes": "Fascikel 0.12.0: karta Odosielanie a rýchle akcie prečítané/neprečítané a kôš."
+  "version": "0.12.1",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.12.1/Fascikel-0.12.1-x64-setup.exe",
+  "sha256": "f9232242b28209d8c49abfa3c1ac5e6d31d760478443ec42cfa9d8f480b455aa",
+  "size": 9591037,
+  "publishedAt": "2026-11-28T20:19:12.545Z",
+  "notes": "Fascikel 0.12.1: odosielacie identity (aliasy) a náhľad HTML podpisu."
 }
