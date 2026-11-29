@@ -1,8 +1,8 @@
 {
-  "version": "0.13.3",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.3/Fascikel-0.13.3-x64-setup.exe",
-  "sha256": "b992f67a6262a94f6da3308d289aedc8fe6f32a23015856f5f10ea09ca0b6b8f",
-  "size": 9640530,
-  "publishedAt": "2026-11-29T11:21:07.285Z",
-  "notes": "Fascikel 0.13.3: štítky v bočnom paneli, správa štítkov, tmavý režim e-mailov."
+  "version": "0.13.4",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.4/Fascikel-0.13.4-x64-setup.exe",
+  "sha256": "0375290d104d8fdcbec797988490fee4b267ebee5e84cdeeab8b05ed3b88fb3b",
+  "size": 9673843,
+  "publishedAt": "2026-11-29T13:49:17.816Z",
+  "notes": "Fascikel 0.13.4: chytré priečinky, rýchla odpoveď, preklad, kontrola odkazov."
 }
