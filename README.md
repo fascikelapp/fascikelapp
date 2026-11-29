@@ -6,7 +6,7 @@ lokálne, databáza aj fulltextový index sú šifrované.
 
 - Web: <https://fascikelapp.github.io/fascikelapp/>
 - Releases: <https://github.com/fascikelapp/fascikelapp/releases>
-- Aktuálna verzia: **0.6.7** (Windows 10/11, x64)
+- Aktuálna verzia: **0.13.3** (Windows 10/11, x64)
 
 ## Čo vie
 
@@ -15,8 +15,10 @@ lokálne, databáza aj fulltextový index sú šifrované.
 | Nástěnka | stavy Hoří / Čaká na teba / Otázka / Čakáš na nich / Rieši sa / Informácie, tri štýly (Dnes, Zoznam, Stĺpce), okná 90 / 30 / 14 dní / Všetko, pripnuté konverzácie, odosielatelia a domény |
 | Účty | Gmail a Office 365 cez prihlásenie v prehliadači (OAuth), IMAP/SMTP s heslom alebo app password, POP3, viac účtov naraz |
 | Bezpečnosť | šifrovaná databáza (SQLCipher), šifrovaný fulltextový index, tokeny v systémovom úložišti, žiadny cloud |
-| Hľadanie | offline fulltext cez Tantivy, filtre, vlákna, štítky |
+| Hľadanie | offline fulltext cez Tantivy, filtre, vlákna, štítky, filtrovanie podľa štítka |
 | Pošta | vlákna, prílohy, koncepty, plánované odoslanie, pravidlá, podpisy |
+| Štítky | lokálne štítky, Outlook/Office 365 categories, IMAP keywords, sekcia v bočnom paneli, správa štítkov |
+| Vzhľad | svetlý a tmavý režim, tmavé e-mailové telá, vlastné pozadie, SK/CZ/EN |
 | Triedenie | rozpoznanie newsletterov, oznámení a spamu s vysvetlením dôvodu, pravidlá adresa/doména/predmet, fronta „K posouzení“, osobná poistka |
 | Jazyky | slovenčina, čeština, angličtina |
 
@@ -36,6 +38,9 @@ Dáta sú uložené v `%APPDATA%\app.fascikel.desktop` (šifrované) a logy v
 
 | Verzia | Obsah |
 |---|---|
+| 0.13.3 | štítky v bočnom paneli, správa štítkov, filter štítkov vo vyhľadávaní, tmavý režim e-mailov |
+| 0.13.0–0.13.2 | Outlook categories, IMAP keywords, štítky pri správach, opravy mazania a čítania |
+| 0.12.x | outbox, identity/aliasy, HTML podpisy, opakované odosielanie |
 | 0.3.1 | prihlásenie Gmail/Office 365, XOAUTH2, čitateľné chyby prihlásenia, tooltipy na Nástěnke |
 | 0.3.0 | OAuth prihlásenie, triedenie pošty (backend), odstránené SOCKS5 polia |
 | 0.2.x | Nástěnka, prípady, šifrovaná databáza a index, údržba úložiska |
