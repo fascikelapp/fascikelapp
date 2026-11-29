@@ -1,8 +1,8 @@
 {
-  "version": "0.13.5",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.5/Fascikel-0.13.5-x64-setup.exe",
-  "sha256": "47214218539ed539ac81305f41ab3c121a0087829742b7a061481aeed37ce85b",
-  "size": 9673710,
-  "publishedAt": "2026-11-29T15:15:51.308Z",
-  "notes": "Fascikel 0.13.5: IMAP účet, ikona Outlooku, prehadzovanie účtov a priečinkov, oprava skrývania priečinkov."
+  "version": "0.13.6",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.6/Fascikel-0.13.6-x64-setup.exe",
+  "sha256": "688e892181f687ccfe9409829692288af92cb599033e09f7763ebfc87f9854f9",
+  "size": 9680046,
+  "publishedAt": "2026-11-29T17:49:10.373Z",
+  "notes": "Fascikel 0.13.6: presúvanie správ drag & drop a samostatné okno správy."
 }
