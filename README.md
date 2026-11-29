@@ -6,7 +6,7 @@ lokálne, databáza aj fulltextový index sú šifrované.
 
 - Web: <https://fascikelapp.github.io/fascikelapp/>
 - Releases: <https://github.com/fascikelapp/fascikelapp/releases>
-- Aktuálna verzia: **0.13.8** (Windows 10/11, x64)
+- Aktuálna verzia: **0.14.0** (Windows 10/11, x64)
 
 ## Čo vie
 
@@ -38,6 +38,7 @@ Dáta sú uložené v `%APPDATA%\app.fascikel.desktop` (šifrované) a logy v
 
 | Verzia | Obsah |
 |---|---|
+| 0.14.0 | kalendár, Outlook Graph udalosti, udalosť z mailu, ICS import/export |
 | 0.13.8 | vlastná lišta čítárne – výber akcií a poradie |
 | 0.13.7 | oprava reálneho drag & drop (účty, priečinky, presun správ) |
 | 0.13.6 | presúvanie správ drag & drop na priečinok, samostatné okno správy |

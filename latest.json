@@ -1,8 +1,8 @@
 {
-  "version": "0.13.8",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.8/Fascikel-0.13.8-x64-setup.exe",
-  "sha256": "53b05def4efad8aa19e130717e8a29f39f063e9079d54d63e563115d3f5241ea",
-  "size": 9680240,
-  "publishedAt": "2026-11-29T18:58:00.860Z",
-  "notes": "Fascikel 0.13.8: vlastná lišta čítárne."
+  "version": "0.14.0",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.14.0/Fascikel-0.14.0-x64-setup.exe",
+  "sha256": "3ffd6d42b1adef42ac4ac683efe13dcd27965f5b0719cb19932a886d8919bb54",
+  "size": 9717805,
+  "publishedAt": "2026-11-29T19:30:32.755Z",
+  "notes": "Fascikel 0.14.0: kalendár, Outlook Graph, udalosť z mailu a ICS import/export."
 }
