@@ -1,8 +1,8 @@
 {
-  "version": "0.13.0",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.0/Fascikel-0.13.0-x64-setup.exe",
-  "sha256": "f764e997db056d1cf75cbe2b232b0f229b26c7b9edf01af7e67b2733e0c1800b",
-  "size": 9614375,
-  "publishedAt": "2026-11-29T07:23:22.048Z",
-  "notes": "Fascikel 0.13.0: štítky a Outlook/Office 365 categories."
+  "version": "0.13.2",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.2/Fascikel-0.13.2-x64-setup.exe",
+  "sha256": "2468339aff488f05a564cd6ca1ad5e06858aa0f6c8d115e2e5b416906473dc4b",
+  "size": 9626442,
+  "publishedAt": "2026-11-29T08:27:43.066Z",
+  "notes": "Fascikel 0.13.2: IMAP keywords a opravy z testovania."
 }
