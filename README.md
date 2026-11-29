@@ -6,7 +6,7 @@ lokálne, databáza aj fulltextový index sú šifrované.
 
 - Web: <https://fascikelapp.github.io/fascikelapp/>
 - Releases: <https://github.com/fascikelapp/fascikelapp/releases>
-- Aktuálna verzia: **0.13.4** (Windows 10/11, x64)
+- Aktuálna verzia: **0.13.5** (Windows 10/11, x64)
 
 ## Čo vie
 
@@ -38,6 +38,7 @@ Dáta sú uložené v `%APPDATA%\app.fascikel.desktop` (šifrované) a logy v
 
 | Verzia | Obsah |
 |---|---|
+| 0.13.5 | IMAP účet, ikona Outlooku, prehadzovanie účtov a priečinkov drag & drop, oprava skrývania priečinkov |
 | 0.13.4 | chytré priečinky, rýchla odpoveď, AI preklad, kontrola podozrivých odkazov, nový dizajn pridávania účtu |
 | 0.13.3 | štítky v bočnom paneli, správa štítkov, filter štítkov vo vyhľadávaní, tmavý režim e-mailov |
 | 0.13.0–0.13.2 | Outlook categories, IMAP keywords, štítky pri správach, opravy mazania a čítania |
