@@ -1,8 +1,8 @@
 {
-  "version": "0.13.2",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.2/Fascikel-0.13.2-x64-setup.exe",
-  "sha256": "2468339aff488f05a564cd6ca1ad5e06858aa0f6c8d115e2e5b416906473dc4b",
-  "size": 9626442,
-  "publishedAt": "2026-11-29T08:27:43.066Z",
-  "notes": "Fascikel 0.13.2: IMAP keywords a opravy z testovania."
+  "version": "0.13.3",
+  "url": "https://github.com/fascikelapp/fascikel/releases/download/v0.13.3/Fascikel-0.13.3-x64-setup.exe",
+  "sha256": "b992f67a6262a94f6da3308d289aedc8fe6f32a23015856f5f10ea09ca0b6b8f",
+  "size": 9640530,
+  "publishedAt": "2026-11-29T11:21:07.285Z",
+  "notes": "Fascikel 0.13.3: štítky v bočnom paneli, správa štítkov, tmavý režim e-mailov."
 }
