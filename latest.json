@@ -1,8 +1,8 @@
 {
-  "version": "0.12.1",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.12.1/Fascikel-0.12.1-x64-setup.exe",
-  "sha256": "f9232242b28209d8c49abfa3c1ac5e6d31d760478443ec42cfa9d8f480b455aa",
-  "size": 9591037,
-  "publishedAt": "2026-11-28T20:19:12.545Z",
-  "notes": "Fascikel 0.12.1: odosielacie identity (aliasy) a náhľad HTML podpisu."
+  "version": "0.12.2",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.12.2/Fascikel-0.12.2-x64-setup.exe",
+  "sha256": "3ca7d7677dc6c97271c91d78740cf3735353726f2c67c675d3fd6ee0a3e4e4ce",
+  "size": 9611412,
+  "publishedAt": "2026-11-29T06:49:57.725Z",
+  "notes": "Fascikel 0.12.2: opakované odosielanie a viac pomenovaných podpisov."
 }
