@@ -1,8 +1,8 @@
 {
-  "version": "0.13.7",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.7/Fascikel-0.13.7-x64-setup.exe",
-  "sha256": "864de5dc6ee1f8de68d39839eb4a113dc76f99cbb0467056157c5358552992a0",
-  "size": 9678626,
-  "publishedAt": "2026-11-29T18:05:41.016Z",
-  "notes": "Fascikel 0.13.7: oprava reálneho drag & drop v ľavom paneli a presúvania správ."
+  "version": "0.13.8",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.8/Fascikel-0.13.8-x64-setup.exe",
+  "sha256": "53b05def4efad8aa19e130717e8a29f39f063e9079d54d63e563115d3f5241ea",
+  "size": 9680240,
+  "publishedAt": "2026-11-29T18:58:00.860Z",
+  "notes": "Fascikel 0.13.8: vlastná lišta čítárne."
 }
