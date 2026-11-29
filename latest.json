@@ -1,8 +1,8 @@
 {
-  "version": "0.12.2",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.12.2/Fascikel-0.12.2-x64-setup.exe",
-  "sha256": "3ca7d7677dc6c97271c91d78740cf3735353726f2c67c675d3fd6ee0a3e4e4ce",
-  "size": 9611412,
-  "publishedAt": "2026-11-29T06:49:57.725Z",
-  "notes": "Fascikel 0.12.2: opakované odosielanie a viac pomenovaných podpisov."
+  "version": "0.13.0",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.13.0/Fascikel-0.13.0-x64-setup.exe",
+  "sha256": "f764e997db056d1cf75cbe2b232b0f229b26c7b9edf01af7e67b2733e0c1800b",
+  "size": 9614375,
+  "publishedAt": "2026-11-29T07:23:22.048Z",
+  "notes": "Fascikel 0.13.0: štítky a Outlook/Office 365 categories."
 }
