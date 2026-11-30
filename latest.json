@@ -1,8 +1,8 @@
 {
-  "version": "0.14.0",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.14.0/Fascikel-0.14.0-x64-setup.exe",
-  "sha256": "3ffd6d42b1adef42ac4ac683efe13dcd27965f5b0719cb19932a886d8919bb54",
-  "size": 9717805,
-  "publishedAt": "2026-11-29T19:30:32.755Z",
-  "notes": "Fascikel 0.14.0: kalendár, Outlook Graph, udalosť z mailu a ICS import/export."
+  "version": "0.15.0",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.15.0/Fascikel-0.15.0-x64-setup.exe",
+  "sha256": "cca2be646d4c1ba9c86906b8a7ad34ae2cc7bebd63b8b3c90aae33d4e89b4468",
+  "size": 9724133,
+  "publishedAt": "2026-11-30T19:14:54.055Z",
+  "notes": "Fascikel 0.15.0: Timeline a karta osoby."
 }
