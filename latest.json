@@ -1,8 +1,8 @@
 {
-  "version": "0.17.0",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.17.0/Fascikel-0.17.0-x64-setup.exe",
-  "sha256": "b51d0651fc5625e70531e36d53fdda5276c2caed6dc6e45337eec40d159f9f49",
-  "size": 10084868,
-  "publishedAt": "2026-12-01T19:23:58.321Z",
-  "notes": "Fascikel 0.17.0"
+  "version": "0.17.1",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.17.1/Fascikel-0.17.1-x64-setup.exe",
+  "sha256": "111e94c1f8b2dab601dcda2804be3b31be002ab22a2ddee1d3e83505bee438b4",
+  "size": 10087038,
+  "publishedAt": "2026-12-01T19:54:59.224Z",
+  "notes": "Fascikel 0.17.1"
 }
