@@ -1,8 +1,8 @@
 {
-  "version": "0.18.5",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.5/Fascikel-0.18.5-x64-setup.exe",
-  "sha256": "55b26a8b3251e9d284d72444b63ba222ebaa60ab20ecf167b07745fcdae54149",
-  "size": 10113109,
-  "publishedAt": "2026-12-02T08:36:19.394Z",
-  "notes": "Fixed\r\n\r\n- Kontrola aktualizácií: appka už nečíta len `latest.json` z\r\n  `raw.githubusercontent.com` (ktorý ostával na starej verzii kvôli CDN\r\n  cache), ale primárne GitHub Releases API. To vracia vždy najnovší\r\n  release, jeho asset, SHA-256 digest aj poznámky.\r\n- Druhý Outlook účet: ak vyprší prihlásenie účtu, ktorý nemá\r\n  realtime status, kalendárové varovanie ho teraz zapíše do stavu účtu.\r\n  V Nastaveniach → Účty je potom červený s výzvou „Prihlásiť znova“.\r\n- Po reconnecte sa tento stav aj kalendárové varovanie vymažú."
+  "version": "0.18.6",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.6/Fascikel-0.18.6-x64-setup.exe",
+  "sha256": "6a81de45b89f14f4519749df6b05e692c854f970d7a9d735507dfd7f1b20b5c5",
+  "size": 10113333,
+  "publishedAt": "2026-12-02T11:06:21.364Z",
+  "notes": "Fixed\r\n\r\n- Rovnaký názov kategórie na viacerých účtoch: farba udalosti sa už\r\n  nehľadá len podľa názvu, ale podľa dvojice `účet + názov`. „Work“\r\n  z účtu 1 a „Work“ z účtu 2 tak môžu mať každý inú farbu.\r\n- Správa kategórií: panel kategórií má prepínač účtov, takže sa dajú\r\n  spravovať kategórie všetkých vybraných kalendárov, nielen prvého."
 }
