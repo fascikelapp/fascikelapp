@@ -1,8 +1,8 @@
 {
-  "version": "0.18.4",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.4/Fascikel-0.18.4-x64-setup.exe",
-  "sha256": "28c7271dd531f27e52df658ef4dd52708d1e6b9ee70aadf9f9822cb439c82f15",
-  "size": 10112747,
-  "publishedAt": "2026-12-02T08:19:38.767Z",
-  "notes": "Fixed\r\n\r\n- Kalendár po opätovnom prihlásení: reconnect teraz invaliduje\r\n  kalendárové queries, takže staré upozornenie neostane visieť.\r\n- Upozornenie vypíše konkrétne účty, ktorých prihlásenie vypršalo,\r\n  a dá sa zavrieť krížikom."
+  "version": "0.18.5",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.5/Fascikel-0.18.5-x64-setup.exe",
+  "sha256": "55b26a8b3251e9d284d72444b63ba222ebaa60ab20ecf167b07745fcdae54149",
+  "size": 10113109,
+  "publishedAt": "2026-12-02T08:36:19.394Z",
+  "notes": "Fixed\r\n\r\n- Kontrola aktualizácií: appka už nečíta len `latest.json` z\r\n  `raw.githubusercontent.com` (ktorý ostával na starej verzii kvôli CDN\r\n  cache), ale primárne GitHub Releases API. To vracia vždy najnovší\r\n  release, jeho asset, SHA-256 digest aj poznámky.\r\n- Druhý Outlook účet: ak vyprší prihlásenie účtu, ktorý nemá\r\n  realtime status, kalendárové varovanie ho teraz zapíše do stavu účtu.\r\n  V Nastaveniach → Účty je potom červený s výzvou „Prihlásiť znova“.\r\n- Po reconnecte sa tento stav aj kalendárové varovanie vymažú."
 }
