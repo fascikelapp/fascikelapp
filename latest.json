@@ -1,8 +1,8 @@
 {
-  "version": "0.18.7",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.7/Fascikel-0.18.7-x64-setup.exe",
-  "sha256": "1aedaff7975686d1d5acc5e5d6172dd4331f855ba54e619b7d62d1499e0943d3",
-  "size": 10171694,
-  "publishedAt": "2026-12-02T11:53:43.775Z",
-  "notes": "Added\r\n\r\n- MCP server (len na čítanie): Fascikel sprístupní poštu, kalendár,\r\n  kontakty a priečinky klientom Claude Code, Codex a Cursor cez lokálny\r\n  Streamable-HTTP MCP endpoint na `127.0.0.1`. Nástroje nič neodosielajú,\r\n  nepresúvajú ani nemažú.\r\n- Nastavenia → MCP a klienti: zapnutie servera, párovací token, URL,\r\n  výber účtov, klientske konfigurácie a audit volaní.\r\n- Audit: každé volanie nástroja sa zapíše s výsledkom, trvaním a účtami,\r\n  ktoré sa skutočne čítali. Tabuľka drží posledných 1000 záznamov.\r\n\r\nSecurity\r\n\r\n- Server počúva výhradne na loopbacku, vyžaduje `Bearer` token a odmieta\r\n  požiadavky s hlavičkou `Origin` (ochrana pred DNS rebindingom).\r\n- Prístup je obmedzený na vybrané účty; kontakty sú pri obmedzenom rozsahu\r\n  skryté, pretože sú spoločné pre všetky účty.\r\n- Chybové hlášky klientovi neprezrádzajú interné detaily; limity na dávku,\r\n  počet spojení a rozsah kalendára bránia vyčerpaniu zdrojov."
+  "version": "0.18.8",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.8/Fascikel-0.18.8-x64-setup.exe",
+  "sha256": "922ea78c9f9734707dfac2982c9c54bfeaa04b917e77bc1ccb6968cdcbff334e",
+  "size": 10184564,
+  "publishedAt": "2026-12-02T12:48:19.106Z",
+  "notes": "Added\r\n\r\n- Watchdogs: sledovanie odosielateľa, domény alebo konverzácie.\r\n  Nová pošta od sledovaného zdroja zobrazí upozornenie „Fascikel – VIP“\r\n  a môže sa automaticky označiť hviezdičkou. Spravuje sa v\r\n  Nastavenia → Pravidlá.\r\n- Karta osoby: prepínače „Sledovať odosielateľa“ (VIP) a\r\n  „Sledovať doménu“; karta ukáže VIP odznak.\r\n- Nástenka: akcia „Sledovať konverzáciu“ pri prípade.\r\n\r\nFixed\r\n\r\n- Hviezdička z watchdogu sa posiela na server cez frontu pending operácií\r\n  (Gmail, Outlook, IMAP), takže ju ďalšia synchronizácia neprepíše.\r\n  POP3 a lokálne priečinky zostávajú len lokálne.\r\n- Karta osoby už pri vypnutí VIP nemaže pravidlo; zachová hviezdičku\r\n  a ďalšie nastavenia. Watchdog sa priradí účtu správy, z ktorej karta\r\n  vznikla, nielen aktívnemu účtu."
 }
