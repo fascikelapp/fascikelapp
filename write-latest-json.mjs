@@ -10,13 +10,33 @@ if (!version) {
 const exe = `C:/Users/admin/Projects/fascikel/releases/Fascikel-${version}-x64-setup.exe`;
 const bytes = fs.readFileSync(exe);
 const sha256 = crypto.createHash("sha256").update(bytes).digest("hex");
+
+let notes = `Fascikel ${version}`;
+try {
+  const changelog = fs.readFileSync("C:/Users/admin/Projects/fascikel/CHANGELOG.md", "utf8");
+  const marker = `## [${version}]`;
+  const start = changelog.indexOf(marker);
+  if (start >= 0) {
+    const after = changelog.slice(start + marker.length);
+    const next = after.search(/\n## \[/);
+    const section = (next >= 0 ? after.slice(0, next) : after)
+      .replace(/^\s*-\s*\d{4}-\d{2}-\d{2}\s*/, "")
+      .replace(/^###\s*/gm, "")
+      .replace(/\*\*/g, "")
+      .trim();
+    if (section) notes = section;
+  }
+} catch {
+  // Keep the generic note when the changelog is unavailable.
+}
+
 const manifest = {
   version,
   url: `https://github.com/fascikelapp/fascikelapp/releases/download/v${version}/Fascikel-${version}-x64-setup.exe`,
   sha256,
   size: bytes.length,
   publishedAt: new Date().toISOString(),
-  notes: `Fascikel ${version}`,
+  notes,
 };
 
 fs.writeFileSync(
