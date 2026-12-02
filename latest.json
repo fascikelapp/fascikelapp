@@ -1,8 +1,8 @@
 {
-  "version": "0.18.9",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.9/Fascikel-0.18.9-x64-setup.exe",
-  "sha256": "858a54a3ee077293c649052c23da303ccb31963a953d583b9ed9fc4927c5e951",
-  "size": 10200864,
-  "publishedAt": "2026-12-02T14:03:49.223Z",
-  "notes": "Added\r\n\r\n- AI asistent: panel dostupný z Command Palette („AI asistent“) a z\r\n  hľadania. Rozumie prirodzenému zadaniu a pripraví akcie:\r\n  - hľadanie podľa textu, odosielateľa, predmetu a dátumu,\r\n  - návrh odpovede,\r\n  - návrh udalosti do kalendára,\r\n  - presun správy do priečinka,\r\n  - zoznam úloh k prípadu.\r\n- Nič sa nevykoná automaticky: každá akcia má tlačidlo na potvrdenie;\r\n  odpoveď sa len otvorí v editore, správa sa neodošle.\r\n- Kontext: ak je vybraná správa, asistent pracuje s ňou; úlohy sa pridajú\r\n  ku prípadu, ktorý k správe patrí.\r\n\r\nSecurity\r\n\r\n- Akcie sa validujú na backendu: neexistujúci priečinok, neplatné alebo\r\n  spätné dátumy či akcie bez kontextu sa zahodia.\r\n- Obsah e-mailu a zadanie sú v prompte escapované a výslovne označené ako\r\n  dáta, nie inštrukcie.\r\n- Každé volanie prechádza limitmi a zapisuje sa do AI nákladov."
+  "version": "0.18.10",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.10/Fascikel-0.18.10-x64-setup.exe",
+  "sha256": "3268f47695d94cb904ee73d64b56939fc9b0193ab6604db64484d05bac137590",
+  "size": 10208084,
+  "publishedAt": "2026-12-02T15:10:26.511Z",
+  "notes": "Added\r\n\r\n- Export dát (JSON) v Nastavenia → Všeobecné. Export obsahuje účty\r\n  bez hesiel, kontakty, pravidlá, watchdogs, kategórie kalendára,\r\n  rozhodnutia prípadov, úlohy a koncepty. Neobsahuje heslá, tokeny,\r\n  API kľúče ani telá prijatých správ.\r\n- Onboarding pri prvom spustení s prázdnym profilom: privítanie,\r\n  pridanie účtu, voliteľné nastavenie AI a preskočenie. Zobrazí sa len\r\n  raz a existujúcim používateľom sa už neukáže.\r\n\r\nFixed\r\n\r\n- Onboarding sa nezobrazí skôr, než sa načítajú účty, takže pri štarte\r\n  nebliká používateľom, ktorí už účet majú."
 }
