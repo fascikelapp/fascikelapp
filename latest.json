@@ -1,8 +1,8 @@
 {
-  "version": "0.18.6",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.6/Fascikel-0.18.6-x64-setup.exe",
-  "sha256": "6a81de45b89f14f4519749df6b05e692c854f970d7a9d735507dfd7f1b20b5c5",
-  "size": 10113333,
-  "publishedAt": "2026-12-02T11:06:21.364Z",
-  "notes": "Fixed\r\n\r\n- Rovnaký názov kategórie na viacerých účtoch: farba udalosti sa už\r\n  nehľadá len podľa názvu, ale podľa dvojice `účet + názov`. „Work“\r\n  z účtu 1 a „Work“ z účtu 2 tak môžu mať každý inú farbu.\r\n- Správa kategórií: panel kategórií má prepínač účtov, takže sa dajú\r\n  spravovať kategórie všetkých vybraných kalendárov, nielen prvého."
+  "version": "0.18.7",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.7/Fascikel-0.18.7-x64-setup.exe",
+  "sha256": "1aedaff7975686d1d5acc5e5d6172dd4331f855ba54e619b7d62d1499e0943d3",
+  "size": 10171694,
+  "publishedAt": "2026-12-02T11:53:43.775Z",
+  "notes": "Added\r\n\r\n- MCP server (len na čítanie): Fascikel sprístupní poštu, kalendár,\r\n  kontakty a priečinky klientom Claude Code, Codex a Cursor cez lokálny\r\n  Streamable-HTTP MCP endpoint na `127.0.0.1`. Nástroje nič neodosielajú,\r\n  nepresúvajú ani nemažú.\r\n- Nastavenia → MCP a klienti: zapnutie servera, párovací token, URL,\r\n  výber účtov, klientske konfigurácie a audit volaní.\r\n- Audit: každé volanie nástroja sa zapíše s výsledkom, trvaním a účtami,\r\n  ktoré sa skutočne čítali. Tabuľka drží posledných 1000 záznamov.\r\n\r\nSecurity\r\n\r\n- Server počúva výhradne na loopbacku, vyžaduje `Bearer` token a odmieta\r\n  požiadavky s hlavičkou `Origin` (ochrana pred DNS rebindingom).\r\n- Prístup je obmedzený na vybrané účty; kontakty sú pri obmedzenom rozsahu\r\n  skryté, pretože sú spoločné pre všetky účty.\r\n- Chybové hlášky klientovi neprezrádzajú interné detaily; limity na dávku,\r\n  počet spojení a rozsah kalendára bránia vyčerpaniu zdrojov."
 }
