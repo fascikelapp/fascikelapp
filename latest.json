@@ -1,8 +1,8 @@
 {
-  "version": "0.18.3",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.3/Fascikel-0.18.3-x64-setup.exe",
-  "sha256": "b9f26d9b1d29fc4341bca7891fcef1adf3614bb963ec35ff4153c2af5787e067",
-  "size": 10106843,
-  "publishedAt": "2026-12-02T08:02:44.691Z",
-  "notes": "Added\r\n\r\n- Čiara aktuálneho času v dennom a týždennom zobrazení – červená\r\n  línia v stĺpci dnešného dňa, aktualizuje sa každú minútu.\r\n- Aktualizácia aplikácie: po inštalácii sa appka sama znovu spustí\r\n  a zobrazí odklikateľné okno „Čo je nové“ so zoznamom zmien.\r\n\r\nFixed\r\n\r\n- Po aktualizácii už aplikácia nezostane zatvorená; nová verzia sa\r\n  spustí cez odpojený PowerShell watcher po skončení inštalátora.\r\n- `latest.json` teraz preberá poznámky z CHANGELOGu, takže okno\r\n  „Čo je nové“ má skutočný zoznam zmien."
+  "version": "0.18.4",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.4/Fascikel-0.18.4-x64-setup.exe",
+  "sha256": "28c7271dd531f27e52df658ef4dd52708d1e6b9ee70aadf9f9822cb439c82f15",
+  "size": 10112747,
+  "publishedAt": "2026-12-02T08:19:38.767Z",
+  "notes": "Fixed\r\n\r\n- Kalendár po opätovnom prihlásení: reconnect teraz invaliduje\r\n  kalendárové queries, takže staré upozornenie neostane visieť.\r\n- Upozornenie vypíše konkrétne účty, ktorých prihlásenie vypršalo,\r\n  a dá sa zavrieť krížikom."
 }
