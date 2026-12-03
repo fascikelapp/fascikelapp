@@ -1,8 +1,8 @@
 {
-  "version": "0.18.10",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.10/Fascikel-0.18.10-x64-setup.exe",
-  "sha256": "3268f47695d94cb904ee73d64b56939fc9b0193ab6604db64484d05bac137590",
-  "size": 10208084,
-  "publishedAt": "2026-12-02T15:10:26.511Z",
-  "notes": "Added\r\n\r\n- Export dát (JSON) v Nastavenia → Všeobecné. Export obsahuje účty\r\n  bez hesiel, kontakty, pravidlá, watchdogs, kategórie kalendára,\r\n  rozhodnutia prípadov, úlohy a koncepty. Neobsahuje heslá, tokeny,\r\n  API kľúče ani telá prijatých správ.\r\n- Onboarding pri prvom spustení s prázdnym profilom: privítanie,\r\n  pridanie účtu, voliteľné nastavenie AI a preskočenie. Zobrazí sa len\r\n  raz a existujúcim používateľom sa už neukáže.\r\n\r\nFixed\r\n\r\n- Onboarding sa nezobrazí skôr, než sa načítajú účty, takže pri štarte\r\n  nebliká používateľom, ktorí už účet majú."
+  "version": "0.18.11",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.11/Fascikel-0.18.11-x64-setup.exe",
+  "sha256": "a9aa617277b52de21c2ae0796727c2d3dafd88a499d30947aff5fb5ccca31a28",
+  "size": 10572821,
+  "publishedAt": "2026-12-03T17:53:49.844Z",
+  "notes": "Added\r\n\r\n- S/MIME – čítanie: import vlastného certifikátu a súkromného kľúča\r\n  (.p12/.pfx alebo PEM), overenie podpisu a dešifrovanie prijatých správ.\r\n  Dešifrovaný text sa drží len v pamäti a nikdy sa neukladá do DB,\r\n  fulltextu ani AI.\r\n- S/MIME – odosielanie: podpísanie a šifrovanie v Compose pre SMTP,\r\n  Gmail raw API aj Outlook Graph MIME. Certifikáty príjemcov sa importujú\r\n  v Nastavenia → S/MIME.\r\n- Detekcia: IMAP/POP3 ukladajú S/MIME pri synchronizácii; Outlook a\r\n  Gmail načítajú surové MIME podľa potreby pri otvorení správy.\r\n- Stav dôvery: podpis sa považuje za dôveryhodný len vtedy, keď\r\n  fingerprint certifikátu sedí s certifikátom importovaným pre odosielateľa.\r\n\r\nSecurity\r\n\r\n- Súkromný kľúč zostáva v šifrovanej databáze a nikdy sa neposiela do UI.\r\n- Bcc pri S/MIME je zablokované, aby sa adresy neprezradili v podpísanom\r\n  alebo šifrovanom obsahu.\r\n- Automatický retry už nikdy neodošle S/MIME správu nešifrovane; vyžiada\r\n  si nové odoslanie s pôvodnými voľbami.\r\n- S/MIME a plánované odoslanie sa v UI nekombinujú; undo fronta si voľby\r\n  podpisu/šifrovania zachová.\r\n\r\nKnown limits\r\n\r\n- Prílohy dešifrovanej S/MIME správy sa zatiaľ zobrazujú len ako zoznam.\r\n- S/MIME s Bcc nie je podporované.\r\n- Overenie certifikátu je pinning na importované certifikáty, nie plná\r\n  kontrola CA reťazca/CRL."
 }
