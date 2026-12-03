@@ -1,8 +1,8 @@
 {
-  "version": "0.18.12",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.12/Fascikel-0.18.12-x64-setup.exe",
-  "sha256": "17a729e72ffa3d02bfce81e49ce323b55ab5fbd2623f1868399f5337a0191d74",
-  "size": 10575991,
-  "publishedAt": "2026-12-03T18:33:33.286Z",
-  "notes": "Added\r\n\r\n- S/MIME prílohy: prílohy dešifrovanej správy sa dajú stiahnuť cez\r\n  save dialóg. Appka ich pri tom dešifruje znova, zapisuje len na zvolené\r\n  miesto a nikdy ich neukladá do databázy ani dočasných súborov."
+  "version": "0.18.13",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.13/Fascikel-0.18.13-x64-setup.exe",
+  "sha256": "ce6fc90645d184459cae2b9753986741324be5dd81848958a8934e086898f9e7",
+  "size": 11017738,
+  "publishedAt": "2026-12-03T19:44:27.490Z",
+  "notes": "Added\r\n\r\n- PGP – správa kľúčov: generovanie Ed25519/Curve25519 kľúča, import\r\n  `.asc/.pgp`, export/kopírovanie verejného kľúča a zoznam verejných kľúčov\r\n  príjemcov. Súkromný kľúč zostáva v šifrovanej databáze a neposiela sa do UI.\r\n- Nová karta Nastavenia → PGP.\r\n\r\nKnown limits\r\n\r\n- PGP/MIME podpis, šifrovanie a dešifrovanie správ sú ďalšia fáza;\r\n  táto verzia pripravuje kľúče a bezpečné úložisko.\r\n- Generované kľúče zatiaľ nie sú chránené passphrase; chránia ich šifrovaná\r\n  databáza a Windows profil."
 }
