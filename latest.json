@@ -1,8 +1,8 @@
 {
-  "version": "0.18.13",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.13/Fascikel-0.18.13-x64-setup.exe",
-  "sha256": "ce6fc90645d184459cae2b9753986741324be5dd81848958a8934e086898f9e7",
-  "size": 11017738,
-  "publishedAt": "2026-12-03T19:44:27.490Z",
-  "notes": "Added\r\n\r\n- PGP – správa kľúčov: generovanie Ed25519/Curve25519 kľúča, import\r\n  `.asc/.pgp`, export/kopírovanie verejného kľúča a zoznam verejných kľúčov\r\n  príjemcov. Súkromný kľúč zostáva v šifrovanej databáze a neposiela sa do UI.\r\n- Nová karta Nastavenia → PGP.\r\n\r\nKnown limits\r\n\r\n- PGP/MIME podpis, šifrovanie a dešifrovanie správ sú ďalšia fáza;\r\n  táto verzia pripravuje kľúče a bezpečné úložisko.\r\n- Generované kľúče zatiaľ nie sú chránené passphrase; chránia ich šifrovaná\r\n  databáza a Windows profil."
+  "version": "0.18.14",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.18.14/Fascikel-0.18.14-x64-setup.exe",
+  "sha256": "8c505c0f047e84b967d0d49b5edbf7f1fa5ccfd88a95c2680800951c69f84377",
+  "size": 11148641,
+  "publishedAt": "2026-12-04T19:02:17.653Z",
+  "notes": "Added\r\n\r\n- PGP/MIME odosielanie: podpis, šifrovanie a kombinácia podpisu a\r\n  šifrovania pre SMTP, Gmail aj Outlook. Podpísaná aj šifrovaná časť je\r\n  správne zabalená ako `multipart/signed` / `multipart/encrypted`.\r\n- Výber S/MIME alebo PGP: appka zistí dostupné kľúče, pri prvom použití\r\n  ponúkne sprievodcu a pri oboch možnostiach si pamätá voľbu podľa domény\r\n  príjemcu.\r\n- Rýchly štart: splash už slúži na prednačítanie účtov, priečinkov a\r\n  prvých správ. Prvý klik na správu používa pamäťovú cache a prvé správy sa\r\n  prednačítajú počas animácie.\r\n- Samostatná karta Nastavenia → Plánované odoslania s klikateľným\r\n  tlačidlom v upozornení na kontrolu.\r\n- Formátovaný text: vkladanie z webu, Wordu a Excelu zachová tabuľky,\r\n  farby, zarovnanie a odkazy; obrázky sa vkladajú priamo do tela správy.\r\n- Spravovanie priečinkov: pravý klik na účet otvorí zoznam viditeľných\r\n  priečinkov pre daný účet.\r\n- Esc v editore vyvolá rovnaké potvrdenie ako šípka späť.\r\n\r\nChanged\r\n\r\n- Plánované odoslania už nie sú vo Všeobecných nastaveniach.\r\n- Editor už neponúka samostatný HTML režim; predvolený je Formátovaný text.\r\n- Databázové spojenia sú rozdelené tak, aby synchronizácia neblokovala\r\n  odosielanie a bežnú prácu.\r\n- Compose sa po skončení času na zrušenie odoslania zavrie a odosielanie\r\n  pokračuje na pozadí.\r\n\r\nFixed\r\n\r\n- Koncept si pamätá aj príjemcu napísaného bez potvrdenia Enter.\r\n- Odoslanie už nekončí ticho, keď chýba príjemca alebo odosielateľ.\r\n- Doplnené slovenské a české preklady polí Komu, Kópia a Bcc."
 }
