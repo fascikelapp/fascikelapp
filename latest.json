@@ -1,8 +1,8 @@
 {
-  "version": "0.20.4",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.20.4/Fascikel_0.20.4_x64-setup.exe",
-  "sha256": "2e9b55ca823d649f8b25c3078bb6a7596cd84761b0a8a8dec761b5c231f5e6f7",
-  "size": 11492216,
-  "publishedAt": "2026-12-13T10:02:56Z",
-  "notes": "## [0.20.4] - 2026-12-13\n\n### Opravy\n\n- Hviezdička v lište otvorenej správy sa už hneď prispôsobí stavu: keď je\n  správa označená v zozname, je vyplnená aj v čítačke, a naopak. Zmena sa\n  prejaví aj pri už predtým načítanej správe.\n- Keď sa správa v aplikácii otvorí a po chvíli sa označí ako prečítaná,\n  príslušná karta novej pošty sa sama zavrie. Netreba ju zatvárať ručne;\n  funguje to aj pre inú správu z toho istého vlákna.\n- Ikona aplikácie na paneli úloh má červený odznak s počtom neprečítaných\n  správ v doručenej pošte (nad 99 zobrazí „99+“). Odznak zmizne, keď je\n  počet nula.\n"
+  "version": "0.20.6",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.20.6/Fascikel_0.20.6_x64-setup.exe",
+  "sha256": "3f9bf87f0bfd1778271753e4648024152afb0fd6f5a721784c724777fa6f2c36",
+  "size": 11501507,
+  "publishedAt": "2026-12-13T20:17:03Z",
+  "notes": "## [0.20.6] - 2026-12-13\n\n### AI nastavenia\n\n- Pri známych poskytovateľoch sa už nezobrazuje pole Endpoint; používa sa\n  predvolený endpoint poskytovateľa. Vlastný endpoint sa dá zapnúť\n  zaškrtávacím poľom (napríklad pre OpenCode Zen namiesto OpenCode Go).\n- Model sa pri hostovaných poskytovateľoch nevyplňuje ručne. Po zadaní a\n  uložení API kľúča sa zoznam modelov načíta z poskytovateľa a vyberie sa zo\n  zoznamu. Ak sa zoznam nedá načítať, je dostupné ručné zadanie modelu.\n- Prepnutie poskytovateľa už neprenáša starý lokálny endpoint ani model.\n- OpenCode predvolene používa OpenCode Go endpoint; pre Zen je pripravená\n  nápoveda s adresou `https://opencode.ai/zen/v1`.\n"
 }
