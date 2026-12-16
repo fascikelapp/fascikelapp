@@ -1,8 +1,8 @@
 {
-  "version": "0.21.3",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.21.3/Fascikel_0.21.3_x64-setup.exe",
-  "sha256": "07206a161288cca2b22d1b21dd3d7b2013a4dc6f16e6480006df5a4b111621b6",
-  "size": 11533840,
-  "publishedAt": "2026-12-15T20:48:44Z",
-  "notes": "## [0.21.3] - 2026-12-15\n\n### Sklenený dizajn\n\n- Horný pruh so **hľadaním správ** a pruh **kategórií** (Všetko, Primárne,\n  Newslettery…) už nie sú nepriehľadné šedé pásy. Majú rovnaký matný sklenený\n  materiál ako titulková lišta a bočný panel: priesvitný podklad, rozostrenie\n  a jemný rámik, takže pri obrázku na pozadí ním pozadie prechádza.\n- **Rýchle akcie** v otvorenej správe (pásik s presunom, odpoveďami, rýchlou\n  odpoveďou, smilíkom, štítkami, hviezdičkou, archívom a košom) sú tiež\n  sklenené namiesto plochého sivého pásika. Rovnaký sklenený pásik má aj\n  panel **rýchlej odpovede** vrátane textového poľa.\n- V **zobrazení vlákna** používajú rýchle akcie rozbalenej správy rovnaký\n  farebný pásik ako detail správy: presun do priečinka je prvá ikona bez\n  textu, odpovede sú modrofialovo-zelené, hviezdička je jantárová (plná až\n  po označení) a všetko je v sklenenom zaoblenom pásiku s oddeľovačmi.\n"
+  "version": "0.21.4",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.21.4/Fascikel_0.21.4_x64-setup.exe",
+  "sha256": "53206037a6d60c5c61792f6af429fc52af2fa48b57ee0befc4251ac68a417200",
+  "size": 11529486,
+  "publishedAt": "2026-12-16T08:00:54Z",
+  "notes": "## [0.21.4] - 2026-12-16\n\n### Práca so správou\n\n- V detaile správy sa dá **označiť a skopírovať predmet** aj **meno a adresa\n  odosielateľa** (rovnako v rozbalenej správe v zobrazení vlákna). Tlačidlá\n  ostávajú klikateľné a výber textu ich neotvára.\n- **Dlhý predmet** sa už nerozsekne len výpustkou: po kliku na predmet sa\n  rozbalí na viac riadkov a druhým klikom sa znova zbalí. Pri orezanom\n  predmete je celý text vidieť aj v tooltipe po podržaní myši.\n- Pri **preposlaní správy** je kurzor po otvorení skladania rovno v poli\n  **Komu** namiesto v tele správy.\n\n### Obľúbené priečinky\n\n- V kontextovom menu priečinka pribudlo **Pripnúť medzi obľúbené** /\n  **Odobrať z obľúbených**. Pripnuté priečinky sa zobrazujú navrchu bočného\n  panela pod Prehľadom a Hviezdičkou, každý s názvom priečinka a účtom\n  (napr. `Doručená pošta · Energetikov`) a farbou účtu.\n- Kliknutie na obľúbený priečinok otvorí **len ten priečinok daného účtu**,\n  nie kumulatívny prehľad všetkých účtov. Poradie obľúbených priečinkov sa\n  dá meniť potiahnutím a ukladá sa pre profil.\n\n### Oneskorené odoslanie\n\n- Upozornenie **Zrušiť odoslanie** (Undo Send) a hlásenie o plánovanom\n  odoslaní, ktoré vyžaduje kontrolu, majú teraz rovnaký **sklenený toast**\n  ako ostatné oznámenia: vpravo dole v spoločnom zásobníku notifikácií,\n  písmo 14 px, ikona, názov správy, tlačidlo akcie a rovnaký rámik.\n"
 }
