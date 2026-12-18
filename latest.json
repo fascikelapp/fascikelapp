@@ -1,8 +1,8 @@
 {
-  "version": "0.22.3",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.22.3/Fascikel_0.22.3_x64-setup.exe",
-  "sha256": "7d5f329683eaa35ad3f655b781aac19b47d969049ca3ef3668579bf94483e231",
-  "size": 11588768,
-  "publishedAt": "2026-12-17T21:57:31Z",
-  "notes": "## [0.22.3] - 2026-12-17\n\n### Outlook work/school `$select` polia\n\n- Work/school (Microsoft 365) schránky znova dostávajú z Graph `$select`\n  polia `sensitivity` a `meetingMessageType`, takže sa správne naplní\n  citlivosť správy aj typ pozvánky na stretnutie.\n- Známe osobné/spotrebiteľské adresy (`outlook.com`, `hotmail.com`,\n  `live.com`, `gmail.com`, …) rozšírené polia v `$select` nežiadajú vôbec.\n  Pri neznámej doméne alebo aliase sa najprv skúsi rozšírený `$select`\n  a ak Graph odpovie 400 `Could not find a property named ...`, provider\n  automaticky prejde na základný `$select` a zapamätá si to pre ďalšie\n  požiadavky. Tým funguje práca s Outlook.com aj Microsoft 365.\n"
+  "version": "0.22.4",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.22.4/Fascikel_0.22.4_x64-setup.exe",
+  "sha256": "db5116a5a4d7a174780ffee21c09c1e6c4d1b6c17583348c7b5743cbfec5fc27",
+  "size": 11596183,
+  "publishedAt": "2026-12-18T07:25:18Z",
+  "notes": "## [0.22.4] - 2026-12-18\n\n### Obnova IMAP po výpadku internetu\n\n- Po prerušení spojenia (Windows `os error 10054` / forcibly closed,\n  connection reset, peer closed, TLS EOF, `Session expired` / `Bye`) IMAP\n  worker už spojenie obnoví a zopakuje synchronizáciu namiesto opakovania\n  chýb na mŕtvej session. Manuálna synchronizácia tak po výpadku internetu\n  znovu načíta poštu.\n- Ak sa sync worker spustí počas výpadku internetu, prvý neúspešný\n  `connect` ho už neukončí; pripája sa s backoffom až do obnovenia spojenia\n  alebo zastavenia.\n- `disconnect` uvoľní pokazenú session s krátkym timeoutom, aby reconnect\n  nečakal na LOGOUT zo siete, ktorá už neodpovedá.\n\n### Možnosti odosielania podľa typu schránky\n\n- Potvrdenie o doručení a prečítaní je v hlavičke vedľa šifrovania ako\n  moderný on/off prepínač.\n- Pribudla **Dôležitosť** (nízka / normálna / vysoká) pre všetky typy\n  schránok a **Citlivosť** (normálna / osobná / súkromná / dôverná) pre\n  IMAP, Gmail/SMTP a Outlook work/school. Outlook.com osobný účet citlivosť\n  nezobrazuje, pretože Graph ju pre osobné schránky odmieta.\n- Odosielanie: Gmail a SMTP používajú hlavičky `Importance`, `X-Priority`\n  a `Sensitivity`; Outlook nastaví Graph `importance` a `sensitivity`.\n  Voľby sa ukladajú do konceptu, zachovajú sa pri Undo Send, plánovanom\n  odoslaní aj opakovaní z outboxu. IMAP parser číta hlavičku `Sensitivity`.\n\n### Farby ikoniek rýchlych akcií na nástenke\n\n- Ikonky rýchlych akcií majú farby v hustej aj tichej nástenke: hotovo\n  zelená, VIP jantárová, pripnutie modrá a sledovanie fialová (vrátane\n  hover a active stavu).\n"
 }
