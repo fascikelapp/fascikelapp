@@ -7,7 +7,7 @@ if (!version) {
   process.exit(1);
 }
 
-const exe = `C:/Users/admin/Projects/fascikel/releases/Fascikel-${version}-x64-setup.exe`;
+const exe = `C:/Users/admin/Projects/fascikel/releases/Fascikel_${version}_x64-setup.exe`;
 const bytes = fs.readFileSync(exe);
 const sha256 = crypto.createHash("sha256").update(bytes).digest("hex");
 
@@ -32,7 +32,7 @@ try {
 
 const manifest = {
   version,
-  url: `https://github.com/fascikelapp/fascikelapp/releases/download/v${version}/Fascikel-${version}-x64-setup.exe`,
+  url: `https://github.com/fascikelapp/fascikel/releases/download/v${version}/Fascikel_${version}_x64-setup.exe`,
   sha256,
   size: bytes.length,
   publishedAt: new Date().toISOString(),
