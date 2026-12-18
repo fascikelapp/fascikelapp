@@ -32,7 +32,9 @@ try {
 
 const manifest = {
   version,
-  url: `https://github.com/fascikelapp/fascikel/releases/download/v${version}/Fascikel_${version}_x64-setup.exe`,
+  // Installers are published in the public release repository; the source
+  // repository is private, so anonymous update downloads must use this one.
+  url: `https://github.com/fascikelapp/fascikelapp/releases/download/v${version}/Fascikel_${version}_x64-setup.exe`,
   sha256,
   size: bytes.length,
   publishedAt: new Date().toISOString(),
