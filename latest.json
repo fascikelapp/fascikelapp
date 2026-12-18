@@ -1,8 +1,8 @@
 {
-  "version": "0.22.6",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.22.6/Fascikel_0.22.6_x64-setup.exe",
-  "sha256": "52e2106c3bcd653400c2635968edb1a719dcd89fd968ac31430df74b97865021",
-  "size": 11591184,
-  "publishedAt": "2026-12-18T15:38:29Z",
-  "notes": "### Produk─Źn├Ż audit, z├ívislosti a redakcia diagnostiky\n\n- Opraven├í vysok├í zranite─żnos┼ą DOMPurify (XSS) aktualiz├íciou na 3.5.1.\n- Cielen├ę bezpe─Źnostn├ę aktualiz├ície Rust z├ívislost├ş (lettre, ammonia,\n  hickory-resolver, quick-xml, rustls, openssl, zip, serde_json, quinn,\n  zstd a ─Ćal┼íie); `cargo audit` bez akt├şvnych zranite─żnost├ş (3 zdokumentovan├ę\n  upstream PGP v├Żnimky v `.cargo/audit.toml`).\n- Diagnostick├Ż log je d├┤kladnej┼íie redigovan├Ż: OAuth tokeny v JSON/URL/query,\n  `Authorization`/`Cookie` hlavi─Źky, hesl├í, e-maily a pou┼ż├şvate─żsk├ę cesty.\n- Pridan├ę produk─Źn├ę riadiace dokumenty v `docs/production/` (pl├ín, zmeny,\n  rozhodnutia, testovac├ş log)."
+  "version": "0.22.7",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.22.7/Fascikel_0.22.7_x64-setup.exe",
+  "sha256": "6593ddee7bde61b0eb7cd56fa8689e20f36856037768a8a00e9e040b7234be18",
+  "size": 11683333,
+  "publishedAt": "2026-12-18T18:18:12Z",
+  "notes": "### D├íta a z├ílohy\n\n- **Automatick├ę lok├ílne z├ílohy:** Fascikel denne na pozad├ş uklad├í overen├║\n  ┼íifrovan├║ k├│piu datab├ízy (7 denn├Żch + 3 migra─Źn├ę k├│pie) a pred migr├íciou\n  sch├ęmy v┼żdy vytvor├ş bezpe─Źnostn├║ k├│piu; ak by z├íloha zlyhala, migr├ícia\n  neprebehne.\n- **Stav z├ílohy v Nastaveniach:** pri polo┼żke ÔÇ×Tento po─Ź├şta─ŹÔÇť je mal├Ż stavov├Ż\n  kr├║┼żok (zelen├Ż pri ├║spechu, oran┼żov├Ż pri oneskoren├ş, ─Źerven├Ż pri chybe, siv├Ż\n  pred prvou z├ílohou). Po prejden├ş my┼íou alebo fokusom uk├í┼że kedy a ─Źo sa\n  stalo (d├┤vod, ─Źas, ve─żkos┼ą a pr├şpadn├║ chybu).\n- **Prenosn├í ┼íifrovan├í z├íloha (.fbk):** v sekcii D├íta a z├ílohy pribudlo\n  vytvorenie a obnovenie prenosnej z├ílohy chr├ínenej heslom (min. 12 znakov)\n  alebo vygenerovan├Żm recovery k├│dom. Prenesie datab├ízu, k─ż├║─Ź profilu a\n  nastavenia na nov├Ż po─Ź├şta─Ź; obnova re┼íifruje datab├ízu aj chr├ínen├ę polia na\n  nov├Ż profil a pred re┼ítartom ponech├í bezpe─Źnostn├║ k├│piu.\n- **JSON export a import profilu:** export obsahuje aj podpisy a odosielacie\n  identity. Import pon├║ka vo─żbu Zl├║─Źi┼ą alebo Prep├şsa┼ą (s potvrden├şm), p├íruje\n  ├║─Źty pod─ża e-mailu, zobraz├ş s├║hrn pridan├Żch/aktualizovan├Żch/presko─Źen├Żch\n  polo┼żiek a upozorn├ş na ├║─Źty bez zhody.\n- Sekcia D├íta a z├ílohy je prepracovan├í do kompaktn├ęho zoznamu s rovnak├Żmi\n  tokenmi a tla─Źidlami ako ostatn├ę Nastavenia."
 }
