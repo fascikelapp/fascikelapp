@@ -1,8 +1,8 @@
 {
-  "version": "0.22.5",
-  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.22.5/Fascikel_0.22.5_x64-setup.exe",
-  "sha256": "ddb095b813d8ff790043579c37dca4b380f5ca34a92528f76bde00240bf34a3d",
-  "size": 11602067,
-  "publishedAt": "2026-12-18T12:24:17Z",
-  "notes": "## [0.22.5] - 2026-12-18\n\n### Prispôsobenie najmenšiemu oknu\n\n- **Nástenka:** pätička karty sa už nezalomuje mimo kartu — stavový select sa\n  prispôsobí šírke a rýchle akcie sa pri úzkom stĺpci automaticky presunú\n  na ďalší riadok, takže všetky štyri ikonky ostanú viditeľné a klikateľné\n  v hustej aj tichej verzii.\n- **Nová správa:** Dôležitosť a Citlivosť sa presunuli do hlavičky vedľa\n  prepínačov podpisu, šifrovania a potvrdení. Pri šírke do 1050 px sa\n  hlavička rozdelí na riadok s titulkom a tlačidlom Odoslať a samostatný\n  riadok možností; panel režimov editora sa zalomí na celú šírku.\n- **Bočný panel:** zoznam priečinkov má správne obmedzenú výšku, takže pri\n  výške okna 600 px sa už nekreslí pod spodnú navigáciu.\n- **Inbox:** kategórie sa pri šírke do 1050 px zalomia do dvoch riadkov\n  namiesto skrytého horizontálneho posúvania.\n- **Kontakty:** jednopanelový režim sa zapne už pri šírke okna do 980 px\n  (predtým až pod 760 px, čo sa pri minime okna 800 px nedosiahlo).\n"
+  "version": "0.22.6",
+  "url": "https://github.com/fascikelapp/fascikelapp/releases/download/v0.22.6/Fascikel_0.22.6_x64-setup.exe",
+  "sha256": "52e2106c3bcd653400c2635968edb1a719dcd89fd968ac31430df74b97865021",
+  "size": 11591184,
+  "publishedAt": "2026-12-18T15:38:29Z",
+  "notes": "### Produk─Źn├Ż audit, z├ívislosti a redakcia diagnostiky\n\n- Opraven├í vysok├í zranite─żnos┼ą DOMPurify (XSS) aktualiz├íciou na 3.5.1.\n- Cielen├ę bezpe─Źnostn├ę aktualiz├ície Rust z├ívislost├ş (lettre, ammonia,\n  hickory-resolver, quick-xml, rustls, openssl, zip, serde_json, quinn,\n  zstd a ─Ćal┼íie); `cargo audit` bez akt├şvnych zranite─żnost├ş (3 zdokumentovan├ę\n  upstream PGP v├Żnimky v `.cargo/audit.toml`).\n- Diagnostick├Ż log je d├┤kladnej┼íie redigovan├Ż: OAuth tokeny v JSON/URL/query,\n  `Authorization`/`Cookie` hlavi─Źky, hesl├í, e-maily a pou┼ż├şvate─żsk├ę cesty.\n- Pridan├ę produk─Źn├ę riadiace dokumenty v `docs/production/` (pl├ín, zmeny,\n  rozhodnutia, testovac├ş log)."
 }
