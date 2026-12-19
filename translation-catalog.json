@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "engine": {
+    "version": "llama.cpp b13502 (win-cpu-x64)",
+    "license": "MIT (llama.cpp); LLVM OpenMP Apache-2.0 WITH LLVM-exception",
+    "executable": "fascikel-translate-engine.exe",
+    "files": [
+      {
+        "filename": "LICENSE-LLVM-OpenMP",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/LICENSE-LLVM-OpenMP",
+        "sha256": "fdad1758a9e1f9d5a81e18879b3406772115edc92c24bfa36b70c654f325e8e4",
+        "size": 19741
+      },
+      {
+        "filename": "LICENSE-llama.cpp.txt",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/LICENSE-llama.cpp.txt",
+        "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+        "size": 1078
+      },
+      {
+        "filename": "fascikel-translate-engine.exe",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/fascikel-translate-engine.exe",
+        "sha256": "959c206d4d165ae446c55f8b2c43c527a77f64d50ecf05d0ca5095cd8299af04",
+        "size": 10240
+      },
+      {
+        "filename": "ggml-base.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-base.dll",
+        "sha256": "138003999535a8f9da2ceba137c77a25b4d4737fb5a26f1929e73f23384fe68c",
+        "size": 889856
+      },
+      {
+        "filename": "ggml-cpu-alderlake.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-alderlake.dll",
+        "sha256": "954e3d609842008be92fcb323b48d72e54e97d74c9aea4dbd356041a0fc60d37",
+        "size": 1545216
+      },
+      {
+        "filename": "ggml-cpu-cannonlake.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-cannonlake.dll",
+        "sha256": "f41c2c07029aeecb9813bfa4598df9d98b65e428d3c2f219f21966ee5c8f1082",
+        "size": 1782784
+      },
+      {
+        "filename": "ggml-cpu-cascadelake.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-cascadelake.dll",
+        "sha256": "955099807a92696511717b4aafc4697847f058fe16b40bbe674101a9c472ab7f",
+        "size": 1750016
+      },
+      {
+        "filename": "ggml-cpu-cooperlake.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-cooperlake.dll",
+        "sha256": "c42855c7ea3905c48e04ffaf0a58245d3bad491f7892d110ee1b9031f681b40a",
+        "size": 1759744
+      },
+      {
+        "filename": "ggml-cpu-haswell.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-haswell.dll",
+        "sha256": "aaa353b60d706742b253029c81c8382eab5e8b4f021ecccd43c9b517fa6d930b",
+        "size": 1553920
+      },
+      {
+        "filename": "ggml-cpu-icelake.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-icelake.dll",
+        "sha256": "fc3e4652f611311d59109cffdf6fd6814a7ebb2b35940d238750a9224d352018",
+        "size": 1761280
+      },
+      {
+        "filename": "ggml-cpu-ivybridge.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-ivybridge.dll",
+        "sha256": "cd55497f259e3b8ef2fb234a5da80e54f521a44833809a5fcc7eb724ab37744b",
+        "size": 1419264
+      },
+      {
+        "filename": "ggml-cpu-piledriver.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-piledriver.dll",
+        "sha256": "be8ef1e0b9139efea164e7039ad810fa3f0909a887e506ef3d625153bf6bf4d4",
+        "size": 1415168
+      },
+      {
+        "filename": "ggml-cpu-sandybridge.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-sandybridge.dll",
+        "sha256": "d372c06ff4773121502161be66cbed6bfd232a494ab2572a2526b1af29075d28",
+        "size": 1391616
+      },
+      {
+        "filename": "ggml-cpu-sapphirerapids.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-sapphirerapids.dll",
+        "sha256": "9353bb59ce1e6c0a3e91273796c98ed3d90eb524e064c474646d7385c4c5cd14",
+        "size": 2039808
+      },
+      {
+        "filename": "ggml-cpu-skylakex.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-skylakex.dll",
+        "sha256": "4503bcb46afa515e4e1c573cb355d9102d16a03cef6ce98cdb5f5b2f637f9662",
+        "size": 1774592
+      },
+      {
+        "filename": "ggml-cpu-sse42.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-sse42.dll",
+        "sha256": "4d96119c0c5e62c2d0f47572123f373f8e837532ca9f90e0f7d337df8c6da944",
+        "size": 1013760
+      },
+      {
+        "filename": "ggml-cpu-x64.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-x64.dll",
+        "sha256": "9cdaf026ffd0f72e5f18a01b247294b820294840ec80acab649be405261cb3bc",
+        "size": 1001472
+      },
+      {
+        "filename": "ggml-cpu-zen4.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-cpu-zen4.dll",
+        "sha256": "84801b9a6b1094299a5dc167ed3f678395857ed8f415232eab59725f01bad2af",
+        "size": 1770496
+      },
+      {
+        "filename": "ggml-rpc.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml-rpc.dll",
+        "sha256": "38a06c7c8a876678e106778c27e12a2a8973833e2c7a97b4885a38be13e5bd11",
+        "size": 253952
+      },
+      {
+        "filename": "ggml.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/ggml.dll",
+        "sha256": "a74d02b8b7bd1310c67554f4ca0ec47cbe0555279cfdb783a2a465268d4608bb",
+        "size": 78848
+      },
+      {
+        "filename": "libomp.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/libomp.dll",
+        "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "size": 856064
+      },
+      {
+        "filename": "llama-common.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/llama-common.dll",
+        "sha256": "219edeef53c428fe302322154beb649f8e5bd713d53028071f8f966fa10698cb",
+        "size": 8945152
+      },
+      {
+        "filename": "llama-server-impl.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/llama-server-impl.dll",
+        "sha256": "1dd661f400de465c59eb45933a3272534707b9944e48d541a80a189b125c26af",
+        "size": 10651648
+      },
+      {
+        "filename": "llama.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/llama.dll",
+        "sha256": "ba7d64832698714679983b9c198f4758dffd815e5c5d12af9fd883562ba018cf",
+        "size": 4687360
+      },
+      {
+        "filename": "mtmd.dll",
+        "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/mtmd.dll",
+        "sha256": "3905f9326478945ddd88f2c8ca29ffcbe1acabb86209a92256dda7a5c226467a",
+        "size": 3505664
+      }
+    ]
+  },
+  "packs": [
+    {
+      "id": "hy-mt3-1-8b-q4",
+      "from": "sk",
+      "to": "en",
+      "languages": [
+        "sk",
+        "cs",
+        "en"
+      ],
+      "model": "Hy-MT3 1.8B (Q4_K_M)",
+      "modelId": "hy-mt3-1.8b",
+      "engine": "llama.cpp",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF",
+      "description": "Lokálny preklad slovenčiny, češtiny a angličtiny · Apache-2.0 · vhodné pre PC so 4 GB+ RAM",
+      "totalBytes": 1348441833,
+      "minRamMb": 4096,
+      "minDiskMb": 2048,
+      "contextSize": 4096,
+      "files": [
+        {
+          "filename": "Hy-MT3-1.8B-Q4_K_M.gguf",
+          "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/Hy-MT3-1.8B-Q4_K_M.gguf",
+          "sha256": "bae6e591103654ff43ef0de7d1492f6e6df1f955505f6bb2cc52e86fc399a942",
+          "size": 1348432160
+        },
+        {
+          "filename": "LICENSE-Hy-MT3.txt",
+          "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/LICENSE-Hy-MT3.txt",
+          "sha256": "974b62424d5627567283a4808181293e3ea53894cea7e75341d8e9f5f1b874cc",
+          "size": 9673
+        }
+      ]
+    },
+    {
+      "id": "hy-mt3-1-8b-q8",
+      "from": "sk",
+      "to": "en",
+      "languages": [
+        "sk",
+        "cs",
+        "en"
+      ],
+      "model": "Hy-MT3 1.8B (Q8_0)",
+      "modelId": "hy-mt3-1.8b",
+      "engine": "llama.cpp",
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/tencent/Hy-MT3-1.8B-GGUF",
+      "description": "Vyššia kvalita pre výkonnejšie PC · Apache-2.0 · vhodné pre PC so 6 GB+ RAM",
+      "totalBytes": 1908538121,
+      "minRamMb": 6144,
+      "minDiskMb": 4096,
+      "contextSize": 4096,
+      "files": [
+        {
+          "filename": "Hy-MT3-1.8B-Q8_0.gguf",
+          "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/Hy-MT3-1.8B-Q8_0.gguf",
+          "sha256": "03e246991a57d31fe01ac203331e032eabd327ffd0098e570411b811f6119af8",
+          "size": 1908528448
+        },
+        {
+          "filename": "LICENSE-Hy-MT3.txt",
+          "url": "https://github.com/fascikelapp/fascikelapp/releases/download/translations-v1/LICENSE-Hy-MT3.txt",
+          "sha256": "974b62424d5627567283a4808181293e3ea53894cea7e75341d8e9f5f1b874cc",
+          "size": 9673
+        }
+      ]
+    }
+  ]
+}
